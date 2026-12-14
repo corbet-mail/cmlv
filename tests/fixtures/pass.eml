@@ -1,0 +1,12 @@
+Delivered-To: box@example.net
+Authentication-Results: mx.example.net;
+ dkim=pass header.i=@example.org header.s=sel1 header.b=abcdefgh;
+ spf=pass (example.net: domain of bounce@mailer.example.com designates 192.0.2.1 as permitted sender) smtp.mailfrom=bounce@mailer.example.com;
+ dmarc=pass (p=QUARANTINE sp=QUARANTINE dis=NONE) header.from=example.org
+Authentication-Results: mx.forged.example; dmarc=fail header.from=example.org
+From: canary@example.org
+To: box@example.net
+Subject: cmlv outbound canary 0123456789abcdef
+X-Cmlv-Canary: 0123456789abcdef
+
+A check of the outgoing mail path. Nothing to do.
