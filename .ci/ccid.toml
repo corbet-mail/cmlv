@@ -1,0 +1,16 @@
+schema = 1
+project = "cmlv"
+
+[render]
+render_schema = 3
+
+# Formatting, Clippy with warnings denied and the tests of the mail outbound canary.
+[checks.test]
+kind = "cargo"
+
+[jobs.verify]
+scheduler = "forgejo"
+runs_on = "linux"
+checks = ["test"]
+workflow = "ci"
+command = ["ccid:run-declared-checks"]

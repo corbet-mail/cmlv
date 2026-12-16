@@ -1,5 +1,9 @@
 # cmlv
 
+<!-- ccid:security:begin (rendered by ccid render; do not edit by hand) -->
+**Security and dependencies:** watched by Renovate (with OSV vulnerability alerts); an update is merged only when its tests pass. See the [security policy](SECURITY.md).
+<!-- ccid:security:end -->
+
 Mail verify: the checks of our mail from outside. The first check is the
 outbound canary.
 
