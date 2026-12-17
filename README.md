@@ -7,6 +7,8 @@
 Mail verify: the checks of our mail from outside. The first check is the
 outbound canary.
 
+**What belongs here and what in `cmlc`:** `cmlv` holds the checks of how the rest of the world sees our mail (acceptance at another provider, SPF, DKIM, DMARC); the checks and tools that work on our own mail from the inside (our accounts, mailboxes and server) belong in [`cmlc`](https://git.corbet.ch/corbet-mail/cmlc).
+
 ## The outbound canary
 
 It answers one question: is mail that leaves our system accepted as ours? A run
